@@ -1,0 +1,9 @@
+# Hosting security headers (Netlify / Cloudflare Pages format).
+# For other hosts, apply the same headers via their config (e.g. vercel.json).
+# This file is only served at deploy time — it does not affect local dev.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' blob: https:; connect-src 'self' https://xdutrqsrzvqwozbudfzd.supabase.co; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'self'; form-action 'self'

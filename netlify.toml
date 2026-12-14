@@ -1,0 +1,20 @@
+# Netlify deployment config for VidTerm.
+# Site settings (build command / publish dir) live here so you can drag-and-drop
+# the repo into Netlify and it just works.
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Build-time environment variables must be set in the Netlify dashboard
+# (Site settings → Environment variables) or via `netlify env:set`:
+#   VITE_SUPABASE_URL=https://xdutrqsrzvqwozbudfzd.supabase.co
+#   VITE_SUPABASE_ANON_KEY=<your anon key>
+# They are baked in at build time (VITE_ prefix), so redeploy after changing them.
+
+# SPA fallback — serve index.html for any non-asset path so the app's client-side
+# view routing works on deep links/refresh.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
