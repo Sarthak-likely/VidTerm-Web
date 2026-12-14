@@ -8,7 +8,7 @@
 
 # Build-time environment variables must be set in the Netlify dashboard
 # (Site settings → Environment variables) or via `netlify env:set`:
-#   VITE_SUPABASE_URL=https://xdutrqsrzvqwozbudfzd.supabase.co
+#   VITE_SUPABASE_URL=https://<YOUR_SUPABASE_PROJECT_REF>.supabase.co
 #   VITE_SUPABASE_ANON_KEY=<your anon key>
 # They are baked in at build time (VITE_ prefix), so redeploy after changing them.
 

@@ -23,7 +23,7 @@ npm run dev
 
 Open the printed URL (default `http://localhost:5173`).
 
-## Supabase setup (project `xdutrqsrzvqwozbudfzd`)
+## Supabase setup (project `<YOUR_SUPABASE_PROJECT_REF>`)
 
 This project is linked to the Supabase project and the backend is provisioned via
 the Supabase CLI (`supabase/` workspace). The following are already applied:
@@ -40,7 +40,7 @@ To (re)apply migrations later:
 
 ```sh
 cd web-app
-supabase db push --remote=xdutrqsrzvqwozbudfzd --yes
+supabase db push --remote=<YOUR_SUPABASE_PROJECT_REF> --yes
 ```
 
 ### Required dashboard toggles
@@ -57,7 +57,7 @@ be set via the CLI. **All three affect the app:**
    *"provider is not enabled"*. To enable:
    - Create an OAuth app at https://github.com/settings/developers.
    - Homepage URL: `http://localhost:5173` (or your deployed origin).
-   - Authorization callback URL: `https://xdutrqsrzvqwozbudfzd.supabase.co/auth/v1/callback`.
+   - Authorization callback URL: `https://<YOUR_SUPABASE_PROJECT_REF>.supabase.co/auth/v1/callback`.
    - Paste the `Client ID` and `Client Secret` into Supabase → GitHub.
    - Add your origin to the GitHub redirect whitelist in Supabase too.
 3. **Anonymous** — currently **off**, which is why the guest button fails.
@@ -206,7 +206,7 @@ The `.env` file is gitignored. Your Supabase credentials must be set as
 **build-time environment variables** on the hosting platform (not committed):
 
 ```
-VITE_SUPABASE_URL=https://xdutrqsrzvqwozbudfzd.supabase.co
+VITE_SUPABASE_URL=https://<YOUR_SUPABASE_PROJECT_REF>.supabase.co
 VITE_SUPABASE_ANON_KEY=<your anon key>
 ```
 
